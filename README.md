@@ -2,6 +2,8 @@
 
 A 16-bit JRPG character sprite generator. Single-file HTML artifact — no build step, no dependencies, just open it in a browser.
 
+**Live:** https://toys.paperhurts.com/sprite-forge/
+
 ![Sprite Forge preview](preview.png)
 
 ## What it does
@@ -56,6 +58,15 @@ Hair styles and outfits are deterministic — same state, same pixels. Colors co
 ## Built with
 
 Claude, over four rounds of mobile Safari debugging. Final version works on iOS, Android, and desktop browsers. No frameworks.
+
+## Publishing
+
+Merging to `main` does not publish by itself. The toys site rebuilds daily and picks up `main` then; to
+publish now, run:
+
+```
+gh workflow run deploy.yml -R paperhurts/toys
+```
 
 ## License
 
